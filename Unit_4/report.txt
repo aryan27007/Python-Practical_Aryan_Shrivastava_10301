@@ -1,0 +1,16 @@
+SERVER LOG REPORT
+==============================
+Total lines      : 24
+Total words      : 139
+Total characters : 1119
+
+INFO    : 16
+WARNING : 6
+ERROR   : 2
+
+Top 5 message words:
+  backup      7
+  completed   7
+  login       4
+  processed   4
+  request     4
